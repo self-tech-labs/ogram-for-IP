@@ -60,7 +60,7 @@ for (const [lang, text] of Object.entries(messages)) {
     product_name: "Swiss Trademark Deposit",
     product_label: "Plugin / Swiss Trademark Deposit",
     primary_href: plugin,
-    photo: "/the-wait.webp",
+    photo: "/la-nouvelle-ecole.webp",
     work_body: '<p>' + copy.work_text + '</p><p class="fine-print">' + copy.work_notice + '</p>',
     creator_note: "",
     endpoint_markup: '<a href="' + endpoint + '">' + endpoint.slice("https://".length) + '</a>',

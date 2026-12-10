@@ -12,4 +12,4 @@ The 0.4.0 release adds anonymous daily totals by tool and outcome. The optional 
 
 The global plugin package is in `distribution/swiss-trademark-deposit-global`. The 26 research tools run through the existing MCP endpoint.
 
-The product layout in `public/index.html`, masthead in `templates/header.html`, and navigation CSS and JavaScript are shared with Swiss CaseLaw. Edit translations in `templates/copy.json`. The photograph is the unlettered “The Wait” master from ogram’s “La discussion impossible” LinkedIn campaign.
+The product layout in `public/index.html`, masthead in `templates/header.html`, and navigation CSS and JavaScript are shared with Swiss Case Law. Edit translations in `templates/copy.json`. The photograph is the original office lounge scene from the third ad in ogram’s LinkedIn campaign, “la nouvelle école”, cropped to 4:3 for the product pages.
