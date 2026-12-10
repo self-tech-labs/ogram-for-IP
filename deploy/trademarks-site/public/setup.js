@@ -1,22 +1,28 @@
-const pluginUrl = document.querySelector('.setup-action--primary').href;
-const setupPrompt = `Help me install Swiss Trademark Deposit from ${pluginUrl}. Once it is connected, ask for my proposed mark and business activities. Then use its read-only tools to prepare Nice classes, goods and services wording, and a plan for a live clearance search. Do not claim that an application was filed or a live search was completed.`;
+const promptText = document.getElementById("setup-prompt");
+const copyButton = document.getElementById("copy-prompt");
+const viewPrompt = document.getElementById("view-prompt");
+const confirmation = document.getElementById("copy-success");
 
-const copyButton = document.getElementById('copy-setup-prompt');
-const feedback = document.getElementById('setup-feedback');
-const originalLabel = copyButton.innerHTML;
-let resetTimer;
+function showPrompt() {
+  promptText.closest("details").open = true;
+  promptText.focus();
+}
 
-copyButton.addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(setupPrompt);
-    copyButton.innerHTML = 'Prompt copied <span aria-hidden="true">✓</span>';
-    feedback.textContent = 'Paste it into your agent.';
-    clearTimeout(resetTimer);
-    resetTimer = setTimeout(() => {
-      copyButton.innerHTML = originalLabel;
-      feedback.textContent = '';
-    }, 4000);
-  } catch {
-    feedback.textContent = `Copy this prompt: ${setupPrompt}`;
-  }
-});
+viewPrompt.addEventListener("click", showPrompt);
+if (navigator.clipboard && navigator.clipboard.writeText) {
+  viewPrompt.hidden = true;
+  copyButton.hidden = false;
+  let timer;
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(promptText.textContent);
+      confirmation.hidden = false;
+      clearTimeout(timer);
+      timer = setTimeout(() => { confirmation.hidden = true; }, 4000);
+    } catch {
+      showPrompt();
+      const selection = window.getSelection();
+      if (selection) selection.selectAllChildren(promptText);
+    }
+  });
+}

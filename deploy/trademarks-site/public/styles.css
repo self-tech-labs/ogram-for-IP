@@ -52,3 +52,16 @@ h2{font-size:clamp(38px,3.6vw,54px);margin:0 0 25px}
 @media(max-width:850px){.wrap{width:min(100% - 48px,700px)}.site-header__inner{padding:0 24px;min-height:74px}.site-nav{gap:18px;font-size:13px}.product-layout{display:block;padding-top:50px;padding-bottom:75px}.product-rail{position:static;margin-bottom:60px}.product-rail nav{display:flex;flex-wrap:wrap;gap:17px}.product-rail__label{margin-bottom:20px}.content__grid{display:block}.content aside{margin-top:65px}}
 @media(max-width:500px){.site-nav a:nth-child(2),.site-nav a:nth-child(3){display:none}.site-nav{gap:15px}.product-deck{margin-bottom:42px}.setup-actions{display:grid}.setup-action{width:100%}.plugin-mark{height:240px}.plugin-mark__circle{width:83px;height:83px;font-size:51px;padding-top:12px}.product-intro{padding-bottom:35px}.product-section{padding:45px 0 55px}.site-footer__inner{padding:30px 24px;display:block}.site-footer__inner nav{margin:18px 0}.content{padding:50px 0 70px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.report-form{max-width:36rem;margin:1.5rem 0}
+.report-form fieldset{margin:0;padding:0;border:0}
+.report-form label,#receipt-panel label{display:block;margin:1rem 0 .35rem;font-weight:600}
+.report-form label span,.report-form small{font-weight:400;color:var(--muted)}
+.report-form input,.report-form select,.receipt-input{width:100%;min-height:44px;background:var(--paper);color:var(--ink);border:1px solid #83837a;border-radius:6px;padding:.45rem .7rem;font:inherit}
+.report-form #nice-class{max-width:7rem}
+.form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.25rem;margin:1rem 0}
+.form-actions .setup-action{width:auto;min-height:44px;border-radius:8px;padding:.7rem 1rem}
+.form-link{background:transparent;border:0;padding:.5rem 0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.report-form button:disabled{opacity:.55;cursor:default}
+.receipt-input{font-family:ui-monospace,monospace;font-size:.88rem}
+#receipt-panel h2{margin-top:0}

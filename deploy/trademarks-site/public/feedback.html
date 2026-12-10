@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin">
+  <title>Search feedback — Swiss Trademark Deposit</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/feedback.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to feedback</a>
+  <header class="site-header"><div class="site-header__inner"><a class="wordmark" href="/">ogram<span>Swiss trademark deposit</span></a><nav class="site-nav" aria-label="Main navigation"><a href="/">Overview</a><a href="/privacy">Privacy</a><a href="/support">Support</a></nav></div></header>
+  <main id="main" class="content"><div class="wrap content__grid">
+    <article>
+      <h1>Search feedback</h1>
+      <p class="lead">Tell Parsing Sàrl what went wrong with a Swiss Trademark Deposit search. Only the fields you choose here are sent.</p>
+      <p>Use a generic example. Leave out unpublished marks, client names and personal information. Reports help us investigate issues and improve results. Active reports expire after 30 days. A restricted recovery copy may remain for up to 30 further days. <a href="/privacy">Read the privacy notice</a>.</p>
+      <noscript><p>Enable JavaScript to send or delete a report, or <a href="/support">contact support</a>.</p></noscript>
+      <form id="report-form" class="report-form" method="post" action="/api/wording-feedback" autocomplete="off">
+        <fieldset id="report-fields">
+          <label for="issue">What happened?</label>
+          <select id="issue" required>
+            <option value="" selected disabled>Choose an issue</option>
+            <option value="no_match">No matching wording</option>
+            <option value="wrong_class">Unexpected Nice class</option>
+            <option value="irrelevant_results">Irrelevant results</option>
+            <option value="other">Another search issue</option>
+          </select>
+          <label for="example">Example wording <span>(optional)</span></label>
+          <input id="example" type="text" maxlength="240" aria-describedby="example-limit" autocomplete="off">
+          <small id="example-limit">Up to 240 characters.</small>
+          <label for="nice-class">Nice class <span>(optional)</span></label>
+          <input id="nice-class" type="number" min="1" max="45" step="1" inputmode="numeric">
+        </fieldset>
+        <div class="form-actions">
+          <button id="send-report" class="setup-action setup-action--primary" type="submit" disabled>Send report</button>
+          <button id="clear-report" type="reset" class="form-link">Clear form</button>
+        </div>
+        <p role="status" id="report-status"></p>
+      </form>
+      <section id="receipt-panel" class="note" hidden aria-labelledby="receipt-heading">
+        <h2 id="receipt-heading" tabindex="-1">Report received</h2>
+        <p>Keep this private receipt if you want to delete your report early. Anyone who has it can delete the report.</p>
+        <label for="new-receipt">Your deletion receipt</label>
+        <input type="text" id="new-receipt" class="receipt-input" readonly autocomplete="off" spellcheck="false">
+        <div class="form-actions"><button id="copy-receipt" type="button" class="form-link">Copy receipt</button><a href="#delete">Delete this report</a></div>
+        <p id="receipt-status" role="status"></p>
+      </section>
+      <section id="delete" aria-labelledby="delete-heading">
+        <h2 id="delete-heading">Delete a report</h2>
+        <p>Paste the receipt from your submission to remove its contents from the active store.</p>
+        <form id="delete-form" class="report-form" method="post" action="/api/wording-feedback/delete" autocomplete="off">
+          <label for="delete-receipt">Private deletion receipt</label>
+          <input type="text" id="delete-receipt" class="receipt-input" required maxlength="69" pattern="swd1_[a-f0-9]{64}" autocomplete="off" spellcheck="false" autocapitalize="none">
+          <div class="form-actions"><button id="delete-report" class="setup-action setup-action--secondary" type="submit" disabled>Delete report</button></div>
+          <p id="delete-status" role="status"></p>
+        </form>
+      </section>
+    </article>
+    <aside>Swiss Trademark Deposit<a href="#delete">Delete a report</a><a href="/privacy">Privacy notice</a><a href="/terms">Terms of use</a><a href="/support">Contact support</a></aside>
+  </div></main>
+  <footer class="site-footer"><div class="site-footer__inner"><span>© 2026 Parsing Sàrl · Swiss Trademark Deposit</span><nav aria-label="Footer"><a href="/">Overview</a><a href="/sources">Sources</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></div></footer>
+</body>
+</html>

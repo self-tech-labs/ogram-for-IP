@@ -1,28 +1,76 @@
 <!doctype html>
-<html lang="en">
+<html lang="$lang">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Swiss Trademark Deposit. Prepare a Swiss trademark filing with dated reference data. Created by ogram and enodo.">
-  <title>Swiss Trademark Deposit — ogram</title>
-  <link rel="stylesheet" href="/styles.css">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="$deck">
+  <link rel="canonical" href="$canonical">
+  $alternates
+  <title>$page_title</title>
+  $stylesheets
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="site-header__inner">
-    <a class="wordmark" href="https://ogram.swiss/">ogram</a>
-    <nav class="site-nav" aria-label="Main navigation"><a href="https://ogram.swiss/products">Products</a><a href="https://ogram.swiss/rd">R&amp;D</a><a href="https://ogram.swiss/team">Team</a><a href="https://ogram.swiss/contact">Contact</a></nav>
-  </div></header>
-  <main id="main" class="product-layout wrap">
-    <aside class="product-rail" aria-label="On this page"><div class="product-rail__label"><span class="product-dot"></span> PLUGIN / SWISS TRADEMARK DEPOSIT</div><nav><a href="#purpose">Purpose</a><a href="#work">The work</a><a href="#creators">Creators</a><a href="#connect">Connect</a></nav></aside>
-    <div class="product-body">
-      <section class="product-intro" id="purpose"><h1>Swiss Trademark Deposit</h1><p class="product-deck">Prepare a Swiss trademark filing with clearer classes, wording and next steps.</p><div class="setup-actions"><a class="setup-action setup-action--primary" href="https://chatgpt.com/plugins/plugin_asdk_app_6ab4d705c86081a4ab5e7d5886adc6cd?open_in_app">Install ChatGPT plugin</a><button class="setup-action setup-action--secondary" id="copy-setup-prompt" type="button">Copy setup prompt <span aria-hidden="true">▢</span></button></div><p class="setup-feedback" id="setup-feedback" aria-live="polite"></p><p class="setup-legal">Review the <a href="/terms">Terms of use</a> and <a href="/privacy">Privacy notice</a> before using the plugin.</p><div class="plugin-mark" aria-hidden="true"><div class="plugin-mark__top">ogram <span>×</span> enodo</div><div class="plugin-mark__center"><div class="plugin-mark__circle">®</div></div><div class="plugin-mark__bottom">SWISS TRADEMARK DEPOSIT <span>01 / 03</span></div></div></section>
-      <section class="product-section" id="work"><div class="chapter-label">01 / THE WORK</div><h2>What it helps with</h2><p>Choose Nice classes. Draft goods and services wording. Check potential absolute-ground issues. Plan a live clearance search before filing.</p><p class="fine-print">The reference data is dated. The plugin does not file applications or complete a live clearance search. You are responsible for verifying results and filing decisions.</p></section>
-      <section class="product-section" id="creators"><div class="chapter-label">02 / CREATORS</div><h2>Created by ogram and enodo.</h2><p><a href="https://ogram.swiss/">ogram.swiss</a> builds and operates the service. <a href="https://enodo.ch/">enodo.ch</a> contributes the Swiss legal-practice perspective.</p></section>
-      <section class="product-section" id="connect"><div class="chapter-label">03 / CONNECT</div><h2>One endpoint.</h2><p class="endpoint-link"><a href="https://trademarks.ogram.swiss/mcp">trademarks.ogram.swiss/mcp</a></p><p class="fine-print">Read-only tools. No separate service account.</p><div class="detail-links"><a href="/sources">Sources</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></div></section>
-    </div>
-  </main>
-  <footer class="site-footer"><div class="site-footer__inner"><span>ogram · Lausanne <a href="https://parsing.swiss/">by Parsing Sàrl</a></span><nav aria-label="Footer"><a href="https://ogram.swiss/">ogram.swiss</a><a href="https://enodo.ch/">enodo.ch</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:info@ogram.ch">info@ogram.ch</a></nav><span>Built in Switzerland.</span></div></footer>
-  <script src="/setup.js" defer></script>
+  <a class="skip-link" href="#main">$skip</a>
+  <div class="page-shell">
+    $header
+    $theme_script
+    <main id="main" class="product-layout wrap" tabindex="-1">
+      <aside class="product-rail" aria-label="$on_page">
+        <div class="product-rail__label"><span class="product-dot"></span>$product_label</div>
+        <nav aria-label="$sections">
+          <a href="#purpose">$purpose</a><a href="#work">$work</a><a href="#creators">$creators</a><a href="#connect">$connect</a>
+        </nav>
+      </aside>
+      <div class="product-body">
+        <section class="product-intro" id="purpose">
+          <h1>$product_name</h1>
+          <p class="product-deck">$deck</p>
+          <div class="setup-actions">
+            <a class="setup-action setup-action--primary" href="$primary_href">$connect_cta</a>
+            <a class="setup-action setup-action--secondary" href="#setup-prompt" id="view-prompt">$view_prompt</a>
+            <button class="setup-action setup-action--secondary" type="button" id="copy-prompt" hidden>
+              $copy_prompt <span class="copy-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+          <p class="setup-feedback" role="status"><span id="copy-success" hidden>$copied</span></p>
+          <p class="setup-legal">$intro_notice <a href="/privacy">$privacy</a> · <a href="/terms">$terms</a></p>
+          <img class="campaign-photo" src="$photo" width="1200" height="900" alt="$photo_alt">
+        </section>
+        <section class="product-section" id="work">
+          <div class="chapter-label">01 / $work</div>
+          <h2>$work_title</h2>
+          $work_body
+        </section>
+        <section class="product-section" id="creators">
+          <div class="chapter-label">02 / $creators</div>
+          <h2>$creators_title</h2>
+          <p>$attribution</p>
+          $creator_note
+        </section>
+        <section class="product-section" id="connect">
+          <div class="chapter-label">03 / $connect</div>
+          <h2>$connect_title</h2>
+          <p class="endpoint-link">$endpoint_markup</p>
+          <p>$instructions</p>
+          <p class="fine-print">$privacy_note</p>
+          <details class="setup-detail">
+            <summary>$view_prompt</summary>
+            <p class="fine-print" id="setup-prompt" tabindex="-1">$prompt</p>
+          </details>
+          <nav class="detail-links" aria-label="$information">
+            <a href="$source_path">$source_label</a><a href="/privacy">$privacy</a><a href="/terms">$terms</a><a href="/support">$support</a>
+          </nav>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="site-footer__inner">
+      <span>ogram · $switzerland <a href="https://parsing.swiss/">$by_parsing</a></span>
+      <nav aria-label="$footer"><a href="$home">ogram.swiss</a>$partner_link<a href="/privacy">$privacy</a>
+        <a href="/terms">$terms</a><a href="mailto:$email">$email</a></nav>
+      <span>$swiss_made</span>
+    </div></footer>
+  </div>
+  $setup_script
 </body>
 </html>

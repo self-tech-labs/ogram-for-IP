@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "outputDirectory": "public",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
@@ -12,21 +12,72 @@
     {
       "source": "/health",
       "destination": "https://swiss-trademark-mcp.ervaucher.workers.dev/health"
+    },
+    {
+      "source": "/api/wording-feedback",
+      "destination": "https://swiss-trademark-mcp.ervaucher.workers.dev/api/wording-feedback"
+    },
+    {
+      "source": "/api/wording-feedback/delete",
+      "destination": "https://swiss-trademark-mcp.ervaucher.workers.dev/api/wording-feedback/delete"
     }
   ],
   "headers": [
     {
       "source": "/mcp",
       "headers": [
-        { "key": "Cache-Control", "value": "no-store" }
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    },
+    {
+      "source": "/api/wording-feedback/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/feedback",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
+        }
+      ]
+    }
+  ],
+  "buildCommand": "node build.mjs",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/fr",
+      "permanent": false
     }
   ]
 }
