@@ -1,0 +1,37 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="wordmark" href="$home">ogram</a>
+    <nav class="site-nav" aria-label="$navigation">$site_links</nav>
+    <div class="header-utilities">
+      <details class="appearance-menu">
+        <summary aria-label="$appearance" title="$appearance">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <g class="theme-system-icon"><rect x="2" y="3" width="16" height="11" rx="1.5"/><path d="M10 14v3M6.5 17h7"/></g>
+            <g class="theme-light-icon"><circle cx="10" cy="10" r="3.3"/><path d="M10 1.5v2m0 13v2M1.5 10h2m13 0h2M4 4l1.4 1.4m9.2 9.2L16 16M4 16l1.4-1.4m9.2-9.2L16 4"/></g>
+            <path class="theme-dark-icon" d="M17.2 11.4A7.4 7.4 0 0 1 8.6 2.8a7.4 7.4 0 1 0 8.6 8.6Z"/>
+          </svg>
+        </summary>
+        <fieldset>
+          <legend>$appearance</legend>
+          <label><input type="radio" name="og-theme" id="theme-light" value="light"> $light</label>
+          <label><input type="radio" name="og-theme" id="theme-dark" value="dark"> $dark</label>
+          <label><input type="radio" name="og-theme" id="theme-auto" value="auto" checked> $system</label>
+        </fieldset>
+      </details>
+      <nav class="language-short" aria-label="$language">$other_languages</nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu" hidden>$menu <span aria-hidden="true"></span></button>
+    </div>
+  </div>
+  <dialog class="site-menu" id="site-menu" aria-label="$menu">
+    <div class="menu-masthead"><a class="wordmark" href="$home">ogram</a>
+      <form method="dialog"><button class="menu-close" type="submit" autofocus>$close <span aria-hidden="true">×</span></button></form>
+    </div>
+    <nav class="menu-pages" aria-label="$navigation">$site_links</nav>
+    <div class="menu-footer">
+      <div><span>$language</span><nav class="menu-languages" aria-label="$language">$all_languages</nav></div>
+      <div><span>$appearance</span><div class="menu-appearance" role="group" aria-label="$appearance">
+        <button type="button" data-theme="light">$light</button><button type="button" data-theme="dark">$dark</button><button type="button" data-theme="auto">$system</button>
+      </div></div>
+    </div>
+  </dialog>
+</header>

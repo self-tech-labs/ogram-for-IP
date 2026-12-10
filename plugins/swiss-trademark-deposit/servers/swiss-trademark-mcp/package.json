@@ -48,7 +48,8 @@
   },
   "overrides": {
     "exceljs": {
-      "uuid": "^11.1.0"
+      "uuid": "^11.1.0",
+      "unzipper": "^0.12.5"
     }
   }
 }
